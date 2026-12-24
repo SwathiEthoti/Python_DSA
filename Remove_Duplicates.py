@@ -9,6 +9,6 @@ nums=[1,2,2,3,1,4,5,6]
 print(unique_nums(nums))
 
 
-# by using sets
+# by using sets 
 nums=[1,2,2,3,1,4,5,6]
 print(list(set(nums)))
